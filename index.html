@@ -65,6 +65,10 @@
   
     </div>
 
+    <div class="mobile-slide-scrollbar" aria-hidden="true">
+      <div class="mobile-slide-scrollbar-thumb"></div>
+    </div>
+
     <div class="scroll-container">
       <div class="slide page-1" id="first">
         <div class="Welcome-Text">Hey There!!</div>
@@ -601,6 +605,15 @@
         let lastTransition = 0;
         let wheelGestureActive = false;
         let wheelIdleTimer;
+        let touchStart = null;
+        const mobileScrollThumb = document.querySelector('.mobile-slide-scrollbar-thumb');
+
+        function updateMobileScrollThumb() {
+          if (!mobileScrollThumb) return;
+          const maxScroll = Math.max(1, container.scrollHeight - container.clientHeight);
+          const position = Math.max(0, Math.min(1, container.scrollTop / maxScroll));
+          mobileScrollThumb.style.top = `${position * 75}%`;
+        }
 
         function slideIndex() {
           return Math.max(0, Math.min(slides.length - 1,
@@ -640,6 +653,40 @@
           const next = slideIndex() + direction;
           if (next >= 0 && next < slides.length) goToSlide(next);
         }, { passive: false });
+
+        // On touchscreens, move to the adjacent slide when the touched section
+        // was already at its scroll boundary. Keep natural scrolling inside
+        // longer sections (About, publications, and academic activities).
+        container.addEventListener('touchstart', event => {
+          if (event.touches.length !== 1) { touchStart = null; return; }
+          const touch = event.touches[0];
+          touchStart = {
+            x: touch.clientX,
+            y: touch.clientY,
+            slide: slideIndex(),
+            canScrollUp: innerCanScroll(event.target, -1),
+            canScrollDown: innerCanScroll(event.target, 1)
+          };
+        }, { passive: true });
+
+        container.addEventListener('touchend', event => {
+          if (!touchStart || event.changedTouches.length !== 1) return;
+          const start = touchStart;
+          touchStart = null;
+          const touch = event.changedTouches[0];
+          const dx = touch.clientX - start.x;
+          const dy = start.y - touch.clientY;
+          if (Math.abs(dy) < 45 || Math.abs(dy) < Math.abs(dx) * 1.25) return;
+          const direction = Math.sign(dy);
+          if ((direction > 0 && start.canScrollDown) ||
+              (direction < 0 && start.canScrollUp)) return;
+          if (Date.now() - lastTransition < 450) return;
+          goToSlide(start.slide + direction);
+        }, { passive: true });
+        container.addEventListener('touchcancel', () => { touchStart = null; }, { passive: true });
+        container.addEventListener('scroll', updateMobileScrollThumb, { passive: true });
+        window.addEventListener('resize', updateMobileScrollThumb);
+        updateMobileScrollThumb();
 
         document.querySelectorAll('.sidebar a[href^="#"]').forEach(link => {
           link.addEventListener('click', event => {
