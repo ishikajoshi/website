@@ -12,28 +12,15 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Ishika Joshi</title>
-    <script>
-      // Check if the user is on a mobile device
-      function redirectMobile() {
-          if (window.innerWidth <= 768) { // Adjust the width as needed
-              window.location.href = "https://ishikajoshi.github.io/condensed-website/"; // The URL to redirect to
-          }
-      }
-
-      // Call the redirect function when the page loads
-      window.onload = redirectMobile;
-
-      
-  </script>
   <!-- Google tag (gtag.js) -->
 
-    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="style.css?v=mobile-layout-2" />
     <link rel="shortcut icon" type="image/x-icon" href="assets/sakura.png" />
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
   </head>
   <body>
     <nav class="navbar">
-      <a href="https://toffee-intro.my.canva.site/portfolio" target="_blank" class="nav-item">
+      <a href="https://toffee-intro.my.canva.site/portfolio" target="_blank" class="nav-item portfolio-link">
         <em>
         Portfolio</em>
     </a>
@@ -67,10 +54,7 @@
         ><span class="tooltiptext">About</span>🙋🏻‍♀️</a
       >
       <a href="#publication" class="tooltip"
-        ><span class="tooltiptext">Publications</span>📝</a
-      >
-      <a href="#proj" class="tooltip"
-        ><span class="tooltiptext">Projects</span>👩🏻‍💻</a
+        ><span class="tooltiptext">Research</span>📝</a
       >
       <a href="#activity" class="tooltip"
       ><span class="tooltiptext">Activities</span>🍃</a
@@ -109,7 +93,7 @@
         <div class="thanks-text-2">
           And this is an attempt at summarising myself through a website:3
         </div> -->
-        <div class="instruction">👋 This is a Horizontal Scroll Website, Scroll to your left to proceed!<br>Also! All the artwork is mine, unless mentioned:)</div>
+        <div class="instruction">👋 Scroll down to explore the next page!<br>Also! All the artwork is mine, unless mentioned :)</div>
       </div>
 
       <div class="slide page-2" id="home">
@@ -119,112 +103,52 @@
           <div>
             <!-- <div class="about-head">About Me</div> -->
             <div class="flex-panel">
-              <div><img src="assets/image-2.gif" class="my-img" /></div>
+              <div class="portrait-container">
+                <img src="assets/image-2.gif" class="my-img" alt="Portrait of Ishika Joshi" />
+              </div>
               <div class="about-text">
                 <div class="highlight-head">Me, Myself, and HCI!</div>
-                <br />
-                <!-- Hey There! I am Ishika and I am a Researcher in
-              <span class="highlight">Human Computer Interaction</span> . I am
-              currently working as HCI Research Associate at Adobe! Priorly, I
-              have been associated with some very cool research at @IIITD,
-              Cornell Tech, Melange Lab, Weave Lab. My research pans over topics
-              like Social Computing, Interactive Computing and HCAI. Before
-              joining Adobe, I graduated from IIITD with a Bachelor in
-              Technology in Computer Science and Design where I studied both
-              design and cs closely along with the intersections of the two.
-              <br />
-              During my Undergrad, I worked heavily with Dr. Pushpendra Singh on
-              Social Computing Research at the Melange Lab. I also did research
-              Interactive Technologies (Interaction Design, AR/VR, Gamification
-              for Education and Storytelling) with Dr. Aman Parnami at the Weave
-              Lab. I collaborated with Dr. Dhruv Kumar for research on Human AI
-              Interaction problems as well.
-              <br />
-              I also collaborated with Dr. Tapan Parikh of Cornell Tech on
-              multiple projects panning over ICTD and Human AI Interaction
-              problems.
-              <br />
-              At Adobe, my current research is aimed at building for Human AI
-              interaction by studying Human – LLM Interactions. I have also
-              worked on interactions for annotation practices for GenAI
-              applications and culturalisation of Adobe Express. -->
-              <p class="about-me-text">
-           I'm Ishika (she/her), a PhD Student in the Department of Computer Science and Engineering at the University of Michigan, Ann Arbor. I broadly research 
-                <span class="highlight-pink">Human-AI Interaction</span>. I come from the beautiful city of New Delhi, India.
-                <br /><br />
+                <div class="about-me-text">
+                  <p>
+                    Hi! I'm Ishika (she/her), a PhD student in the Department of Computer Science and Engineering
+                    at the <strong><a class="intro-links" href="https://cse.engin.umich.edu/" target="_blank" rel="noopener noreferrer">University of Michigan, Ann Arbor</a></strong>,
+                    where I am co-advised by
+                    <strong><a class="intro-links" href="https://qveraliao.com/" target="_blank" rel="noopener noreferrer">Dr. Vera Liao</a></strong>
+                    and <strong><a class="intro-links" href="https://www.nikolabanovic.net/" target="_blank" rel="noopener noreferrer">Dr. Nikola Banovic</a></strong>.
+                    I come from the beautiful city of New Delhi, India! 🌸
+                  </p>
 
-                What connects me to HCI is my intrigue for the tales of
-                <span class="highlight-text">human experiences</span>. I
-                approach these experiences from a reductionist perspective,
-                focusing on the fundamental elements that shape, influence, and
-                evolve them. As Marshall McLuhan said,
-                <em
-                  >"We shape our tools, and thereafter our tools shape us."</em
-                >
-                I’m fascinated by the
-                <span class="highlight-text">bidirectional influences</span>
-                between <span class="highlight-text">human factors</span> like
-                values, culture, philosophies, and environments, and their
-                interactions with complex
-                <span class="highlight-text">social actors like technology</span
-                >.
+                  <p>
+                    My research lies in <strong class="highlight-pink">Human-AI Interaction and Responsible AI</strong>,
+                    where I am particularly interested in understanding and supporting <strong>appropriate AI reliance</strong>.
+                  </p>
 
-                <br />
-                In addition to being a researcher, I'm also a
-                <span class="highlight-purple">designer and developer</span>. I
-                take great joy in using my creative and technical skills to
-                design solutions that amplify and enhance these human
-                experiences, with
-                <span class="highlight-purple">
-                  technology as my creative material.</span
-                >
+                  <p>
+                    I deeply value <strong class="highlight-text">human agency</strong>, which I see as central to
+                    creativity and critical thinking. As AI becomes part of how we work and learn, I explore
+                    <strong>when, how, and to what extent people rely on it</strong>—and how human-AI interactions
+                    can support informed, intentional decisions that respect people's agency, needs, and values.
+                  </p>
 
-                <!-- <br />
-                Currently, I study Human AI Collaboration. Some questions I am interested in addressing include -- <br>
-                <em>(1) How can we build equitable and safe Human-AI interactions that align with diverse community values? </em>
-                
-                <em>(2) How can we evaluate and improve collaborative Human-AI experiences to foster user trust and agency?</em>
-              <br> -->
-              <br>
-              Previously, I completed my Bachelor’s in Technology in
-                <span class="highlight-yellow"
-                  >Computer Science and Design</span
-                >
-                from <a href="https://iiitd.ac.in/academics/btech/csd" class="intro-links">IIITD</a> in 2023. I have conducted research in Interactive
-                Computing, Social Computing, and Human-AI Interaction, with
-                publications at venues like CHI, CSCW, and SIGCSE-TS.I’ve had
-                the privilege to explore these interests through various
-                opportunities at IIITD, Cornell Tech and Adobe. My research include collaborations with   <a href="https://iiitd.ac.in/pushpendra" class="intro-links">Dr. Pushpendra Singh (Melange Lab, IIITD)</a>, 
-                <a href="https://old.iiitd.ac.in/aman" class="intro-links">Dr. Aman Parnami (Weave Lab, IIITD)</a>, <a href="https://tap2k.org/" class="intro-links"> Dr. Tapan Parikh (Cornell Tech) </a> and <a href="https://kudhru.github.io/" class="intro-links"> Dr. Dhruv Kumar (IIITD)</a>,
+                  <p>
+                    As a <strong class="highlight-purple">computer science researcher, designer, and developer</strong>,
+                    I draw on qualitative research methods, design probes, and the development of interactive systems
+                    to investigate these questions and translate insights into meaningful technological interventions.
+                  </p>
 
+                  <p>
+                    Previously, I worked at <strong>Adobe</strong> and <strong>IIIT Delhi</strong> and collaborated
+                    with researchers at <strong>Cornell Tech</strong> on human-AI interaction, creativity, and
+                    interactive computing. I earned my B.Tech in <strong class="highlight-yellow">Computer Science and Design</strong>
+                    from <strong><a class="intro-links" href="https://iiitd.ac.in/academics/btech/csd" target="_blank" rel="noopener noreferrer">IIIT Delhi</a></strong> in 2023.
+                  </p>
 
-
-                <!-- Previously, I completed my Bachelor’s in Technology in
-                <span class="highlight-yellow"
-                  >Computer Science and Design</span
-                >
-                from <a href="https://iiitd.ac.in/academics/btech/csd" class="intro-links">IIITD</a> in 2023. I have conducted research in Interactive
-                Computing, Social Computing, and Human-AI Interaction, with
-                publications at venues like CHI, CSCW, and SIGCSE-TS.I’ve had
-                the privilege to explore these interests through various
-                opportunities. I've worked with <a href="https://iiitd.ac.in/pushpendra" class="intro-links">Dr. Pushpendra Singh</a> on how
-                socio-political unrest affects interactions with job-seeking and
-                mental health technologies, and with <a href="https://old.iiitd.ac.in/aman" class="intro-links">Dr. Aman Parnami</a> on
-                interactive tools for AR/VR and educational storytelling. I also
-                collaborated with <a href="https://tap2k.org/" class="intro-links"> Dr. Tapan Parikh </a>on cultural storytelling and
-                implicit bias in LLMs, and with<a href="https://kudhru.github.io/" class="intro-links"> Dr. Dhruv Kumar </a>on LLMs in
-                Indian classrooms. At Adobe, I have worked with <a href="https://scholar.google.com/citations?user=n8iUBg8AAAAJ&hl=en" class="intro-links">Balaji Krishnamurthy</a>, <a href="https://yunyaoli.github.io/" class="intro-links">Dr. Yunyao Li </a>, and <a href="https://www.linkedin.com/in/tara-kola-a68a7642/" class="intro-links">Tara Kola</a> with my research focusing on Human-AI
-                interaction, studying LLM alignment with human prompts,
-                annotation practices for GenAI, and the culturalization of Adobe
-                Express. -->
-                <br />
-                <br />
-                Outside of research, I find peace in stuff like photography and videography (lots of it), learning different languages (こんにちは), trying different art styles, engaging in art history or works of philosophers and sociologists, sometimes painting, watching a lot of anime or just randomly staring at the sky and reflecting:)
-                <br/>
-                <!-- <span class="highlight-green"
-                  >I will be applying for PhD programs in HCI in Fall 2025!</span
-                > -->
-              </p>
+                  <p>
+                    Outside of research, I find peace in photography and videography (lots of it!),
+                    learning different languages (こんにちは), experimenting with art styles, creating and
+                    consuming music, and watching philosophical debates while embracing existentialism :)
+                  </p>
+                </div>
               </div>
             </div>
           </div>
@@ -232,171 +156,114 @@
       </div>
 
       <div class="slide page-3" id="publication">
-        <div class="publications-head">Publications</div>
-        <div class="google-scholar">
-          This list might not be updated, check
-          <a
-            href="https://scholar.google.com/citations?user=0UDOYOgAAAAJ&hl=en"
-          >
-            Google Scholar
-          </a>
-          here.
-        </div>
-        <div class="pub-content">
-          <img src="assets/lily.png" class="lily" />
-          <div class="paper-wrapper">
-            <div class="papers-container">
-              <a
-              href="https://dl.acm.org/doi/abs/10.1145/3637375"
-              class="paper-link"
-            >
-              <div class="paper">
-                <div class="paper-title">
-                  Navigating the Job-Seeking Journey: Challenges and
-                  Opportunities for Digital Employment Support in Kashmir
+        <div class="publications-layout">
+          <div class="publications-aside">
+            <h2 class="publications-head">Current &amp; Past Research</h2>
+            <p class="research-section-label">CURRENTLY EXPLORING</p>
+            <div class="research-card-list">
+              <article class="research-card">
+                <div class="research-card-header">
+                  <svg class="research-card-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="24" cy="14" r="5" />
+                    <path d="M14 37v-2c0-6 4-10 10-10s10 4 10 10v2" />
+                    <circle cx="10" cy="18" r="4" />
+                    <path d="M4 36v-2c0-5 3-8 7-8h2" />
+                    <circle cx="38" cy="18" r="4" />
+                    <path d="M44 36v-2c0-5-3-8-7-8h-2" />
+                  </svg>
+                  <h3>Investigating the Roles of Organisational Norms in Shaping Appropriate Reliance in Knowledge Work</h3>
                 </div>
-                <div class="paper-desc">
-                  Asra Sakeen Wani, Ishika Joshi, and Pushpendra Singh. 2024.
-                   CSCW1,  2024,
-                 https://doi.org/10.1145/3637375
+                <div class="research-card-body">
+                  <span class="research-status">Work in progress</span>
+                  <p>I examine how journalists use policies and other prescriptive norms to judge appropriate AI reliance, where that guidance fails, and how norm development can better reflect knowledge workers' values.</p>
                 </div>
-                <div class="paper-tag">
-                  <div class="tag" style="background-color: #cc3399">
-                    CSCW'24
-                  </div>
-                  <div class="tag" style="background-color: #669900">
-                    Social Computing
-                  </div>
+              </article>
+              <article class="research-card">
+                <div class="research-card-header">
+                  <svg class="research-card-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M12 12 24 6 38 17 34 35 19 41 8 29Z" />
+                    <path d="m12 12 22 23M24 6 19 41M8 29l30-12" />
+                    <circle cx="12" cy="12" r="3" fill="currentColor" />
+                    <circle cx="24" cy="6" r="3" fill="currentColor" />
+                    <circle cx="38" cy="17" r="3" fill="currentColor" />
+                    <circle cx="34" cy="35" r="3" fill="currentColor" />
+                    <circle cx="19" cy="41" r="3" fill="currentColor" />
+                    <circle cx="8" cy="29" r="3" fill="currentColor" />
+                  </svg>
+                  <h3>Designing for End-User Interpretability</h3>
                 </div>
-              </div>
-              </a>
-              <a
-              href="https://dl.acm.org/doi/abs/10.1145/3613904.3642507"
-              class="paper-link"
-            >
-              <div class="paper">
-                <div class="paper-title">
-                  ”Unrest and trauma stays with you!”: Navigating mental health
-                  and professional service-seeking in Kashmir.
+                <div class="research-card-body">
+                  <span class="research-status">Work in progress</span>
+                  <p>I explore how mechanistic interpretability can make AI behavior more steerable, supporting user control, creative exploration, and faster iteration.</p>
                 </div>
-                <div class="paper-desc">
-                  Asra Sakeen Wani, Ishika Joshi, Nadia Ishfaq Nahvi, and
-                  Pushpendra Singh. CHI 2024
-                  https://doi.org/10.1145/3613904.3642507
-                </div>
-                <div class="paper-tag">
-                  <div class="tag" style="background-color: #f94144">
-                    CHI'24
-                  </div>
-                  <div class="tag" style="background-color: #669900">
-                    Social Computing
-                  </div>
-                </div>
-              </div>
-              </a>
-              <a
-              href="https://dl.acm.org/doi/abs/10.1145/3626252.3630803"
-              class="paper-link"
-            >
-              <div class="paper">
-                <div class="paper-title">
-                  ChatGPT in the Classroom: An Analysis of Its Strengths and
-                  Weaknesses for Solving Undergraduate Computer Science
-                  Questions
-                </div>
-                <div class="paper-desc">
-                  Ishika Joshi, Ritvik Budhiraja, Harshal Dev, Jahnvi Kadia,
-                  Mohammad Osama Ataullah, Sayan Mitra, Harshal D. Akolekar, and
-                  Dhruv Kumar. ACM SIGCSE
-                  2024 https://doi.org/10.1145/3626252.3630803
-                </div>
-                <div class="paper-tag">
-                  <div class="tag" style="background-color: #3399cc">
-                    SIGCSE'24
-                  </div>
-                  <div class="tag" style="background-color: #4d908e">HCAI</div>
-                  <div class="tag" style="background-color: #f9844a">
-                    Education
-                  </div>
-                </div>
-              </div>
+              </article>
             </div>
-          </a>
+          </div>
 
-            <div class="papers-container">
-              <a
-                href="https://dl.acm.org/doi/abs/10.1145/3636243.3636257"
-                class="paper-link"
-              >
-                <div class="paper">
-                  <div class="paper-title">
-                    “It's not like Jarvis, but it's pretty close!” - Examining
-                    ChatGPT's Usage among Undergraduate Students in Computer
-                    Science
-                  </div>
-                  <div class="paper-desc">
-                    Ritvik Budhiraja, Ishika Joshi, Jagat Sesh Challa, Harshal
-                    D. Akolekar, and Dhruv Kumar. ACM ACE 2024 https://doi.org/10.1145/3636243.3636257
-                  </div>
-                  <div class="paper-tag">
-                    <div class="tag" style="background-color: #3399cc">
-                      SIGCSE'24
-                    </div>
-                    <div class="tag" style="background-color: #4d908e">
-                      HCAI
-                    </div>
-                    <div class="tag" style="background-color: #f9844a">
-                      Education
-                    </div>
-                  </div>
-                </div>
-              </a>
-              <div class="paper">
-                <div class="paper-title">
-                  [POSTER] Magical Mirrors and I: Interweaving learning with
-                  mirror play
-                </div>
-                <div class="paper-desc">
-                  Ishika Joshi, & Aman Parnami (2022). Magical Mirrors and I:
-                  Interweaving learning with mirror play
-                  https://doi.org/10.31219/osf.io/nwfqx
-                </div>
-                <div class="paper-tag">
-                  <div class="tag" style="background-color: #f94144">
-                    DIGRA'22
-                  </div>
-                  <div class="tag" style="background-color: #669900">
-                    Gamification
-                  </div>
-                  <div class="tag" style="background-color: #669900">
-                    Education
-                  </div>
-                </div>
-              </div>
-              <div class="paper">
-                <div class="paper-title">
-                  [EXTENDED ABSTRACT] Magical Mirrors and I: Interweaving
-                  learning with mirror play
-                </div>
-                <div class="paper-desc">
-                  Ishika Joshi, Neha Khanna, & Aman Parnami (2022, January).
-                  Magical Mirrors and I: Interweaving learning with mirror play.
-                  In Abstract Proceedings of DiGRA 2022 Conference: Bringing
-                  Worlds Together 2022
-                  https://dl.digra.org/index.php/dl/article/download/1322/1322
-                </div>
-                <div class="paper-tag">
-                  <div class="tag" style="background-color: #f94144">
-                    ACM India HCI'22
-                  </div>
-                  <div class="tag" style="background-color: #669900">
-                    Gamification
-                  </div>
-                  <div class="tag" style="background-color: #669900">
-                    Education
-                  </div>
-                </div>
-              </div>
+          <div class="publications-main">
+            <div class="publications-toolbar">
+              <span class="publications-eyebrow">PAST RESEARCH · PUBLICATIONS</span>
+              <a class="scholar-link" href="https://scholar.google.com/citations?user=0UDOYOgAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">View my Google Scholar <span aria-hidden="true">↗</span></a>
+            </div>
+            <div class="publication-scroll" tabindex="0" aria-label="Scrollable list of publications">
+              <div class="publication-year">2025 <span>✻</span></div>
+              <article class="publication-item">
+                <div class="publication-meta"><span class="publication-venue">ACM FAccT ’25</span><span class="publication-kind">Conference paper</span></div>
+                <h3><a href="https://doi.org/10.1145/3715275.3732208" target="_blank" rel="noopener noreferrer">“Since Lawyers are Males..”: Examining Implicit Gender Bias in Hindi Language Generation by LLMs <span aria-hidden="true">↗</span></a></h3>
+                <p class="publication-authors">Ishita Gupta, <strong>Ishika Joshi</strong>, Adrita Dey, and Tapan Parikh</p>
+              </article>
+              <article class="publication-item">
+                <div class="publication-meta"><span class="publication-venue">ACM IUI ’25</span><span class="publication-kind">Conference paper</span></div>
+                <h3><a href="https://doi.org/10.1145/3708359.3712102" target="_blank" rel="noopener noreferrer">CoPrompter: User-Centric Evaluation of LLM Instruction Alignment for Improved Prompt Engineering <span aria-hidden="true">↗</span></a></h3>
+                <p class="publication-authors"><strong>Ishika Joshi</strong>, Simra Shahid, Shreeya Manasvi Venneti, Manushree Vasu, Yantao Zheng, Yunyao Li, Balaji Krishnamurthy, and Gromit Yeuk-Yin Chan</p>
+              </article>
+              <article class="publication-item">
+                <div class="publication-meta"><span class="publication-venue">EDBT ’25</span><span class="publication-kind">Industrial &amp; applications paper</span></div>
+                <h3><a href="https://www.openproceedings.org/2025/conf/edbt/paper-300.pdf" target="_blank" rel="noopener noreferrer">FISQL: Enhancing Text-to-SQL Systems with Rich Interactive Feedback <span aria-hidden="true">↗</span></a></h3>
+                <p class="publication-authors">Rakesh R. Menon, Kun Qian, Liqun Chen, <strong>Ishika Joshi</strong>, Daniel Pandyan, Jordyn Harrison, Shashank Srivastava, and Yunyao Li</p>
+              </article>
+
+              <div class="publication-year">2024 <span>✻</span></div>
+              <article class="publication-item">
+                <div class="publication-meta"><span class="publication-venue">ACM CSCW ’24</span><span class="publication-kind">Journal article</span></div>
+                <h3><a href="https://doi.org/10.1145/3637375" target="_blank" rel="noopener noreferrer">Navigating the Job-Seeking Journey: Challenges and Opportunities for Digital Employment Support in Kashmir <span aria-hidden="true">↗</span></a></h3>
+                <p class="publication-authors">Asra Sakeen Wani, <strong>Ishika Joshi</strong>, and Pushpendra Singh</p>
+              </article>
+              <article class="publication-item">
+                <div class="publication-meta"><span class="publication-venue">ACM CHI ’24</span><span class="publication-kind">Conference paper</span></div>
+                <h3><a href="https://doi.org/10.1145/3613904.3642507" target="_blank" rel="noopener noreferrer">“Unrest and trauma stays with you!”: Navigating mental health and professional service-seeking in Kashmir <span aria-hidden="true">↗</span></a></h3>
+                <p class="publication-authors">Asra Sakeen Wani, <strong>Ishika Joshi</strong>, Nadia Ishfaq Nahvi, and Pushpendra Singh</p>
+              </article>
+              <article class="publication-item">
+                <div class="publication-meta"><span class="publication-venue">ACM SIGCSE TS ’24</span><span class="publication-kind">Conference paper</span></div>
+                <h3><a href="https://doi.org/10.1145/3626252.3630803" target="_blank" rel="noopener noreferrer">ChatGPT in the Classroom: An Analysis of Its Strengths and Weaknesses for Solving Undergraduate Computer Science Questions <span aria-hidden="true">↗</span></a></h3>
+                <p class="publication-authors"><strong>Ishika Joshi</strong>, Ritvik Budhiraja, Harshal Dev, Jahnvi Kadia, Mohammad Osama Ataullah, Sayan Mitra, Harshal D. Akolekar, and Dhruv Kumar</p>
+              </article>
+              <article class="publication-item">
+                <div class="publication-meta"><span class="publication-venue">ACM ACE ’24</span><span class="publication-kind">Conference paper</span></div>
+                <h3><a href="https://doi.org/10.1145/3636243.3636257" target="_blank" rel="noopener noreferrer">“It’s not like Jarvis, but it’s pretty close!”: Examining ChatGPT’s Usage among Undergraduate Students in Computer Science <span aria-hidden="true">↗</span></a></h3>
+                <p class="publication-authors">Ritvik Budhiraja, <strong>Ishika Joshi</strong>, Jagat Sesh Challa, Harshal D. Akolekar, and Dhruv Kumar</p>
+              </article>
+
+              <div class="publication-year">2023 <span>✻</span></div>
+              <article class="publication-item">
+                <div class="publication-meta"><span class="publication-venue">arXiv ’23</span><span class="publication-kind">Preprint</span></div>
+                <h3><a href="https://arxiv.org/abs/2309.10694" target="_blank" rel="noopener noreferrer">“With Great Power Comes Great Responsibility!”: Student and Instructor Perspectives on the Influence of LLMs on Undergraduate Engineering Education <span aria-hidden="true">↗</span></a></h3>
+                <p class="publication-authors"><strong>Ishika Joshi</strong>, Ritvik Budhiraja, Pranav Deepak Tanna, Lovenya Jain, Mihika Deshpande, Arjun Srivastava, Srinivas Rallapalli, Harshal D. Akolekar, Jagat Sesh Challa, and Dhruv Kumar</p>
+              </article>
+
+              <div class="publication-year">2022 <span>✻</span></div>
+              <article class="publication-item">
+                <div class="publication-meta"><span class="publication-venue">IndiaHCI ’22</span><span class="publication-kind">Poster</span></div>
+                <h3><a href="https://doi.org/10.31219/osf.io/nwfqx" target="_blank" rel="noopener noreferrer">Magical Mirrors and I: Interweaving Learning with Mirror Play <span aria-hidden="true">↗</span></a></h3>
+                <p class="publication-authors"><strong>Ishika Joshi</strong> and Aman Parnami</p>
+              </article>
+              <article class="publication-item">
+                <div class="publication-meta"><span class="publication-venue">DiGRA ’22</span><span class="publication-kind">Extended abstract</span></div>
+                <h3><a href="https://dl.digra.org/index.php/dl/article/download/1322/1322" target="_blank" rel="noopener noreferrer">Magical Mirrors and I: Interweaving Learning with Mirror Play <span aria-hidden="true">↗</span></a></h3>
+                <p class="publication-authors"><strong>Ishika Joshi</strong>, Neha Khanna, and Aman Parnami</p>
+              </article>
+              <div class="publication-endnote">For the latest additions and citation counts, visit <a href="https://scholar.google.com/citations?user=0UDOYOgAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">my Google Scholar profile</a>.</div>
             </div>
           </div>
         </div>
@@ -702,79 +569,19 @@
           <div class="act-content">
             <div class="acad-head">Academic Activities</div>
             <div class="activity-window">
-              <ul>
-                <li>
-                  <b>Adobe Spot Award, 24</b> <br />
-                  <span class="activity-desc">
-                    I was awarded with the Spot Award for my efforts to
-                    integrate HCI methods in the existing AI/ML Research carried
-                    out by the lab and making significant contributions to the
-                    HCI threads of high impact projects like AEP AI Assistant!!
-                  </span>
-                </li>
-                <li>Reviewing, CSCW'24</li>
-                <li>
-                  [Talk] Gave a Talk on 'Interactive Systems and API' at BITS
-                  Pilani, API Day
-                </li>
-                <li>
-                  Awarded the SURF Research Fellowship'2023
-                  <span class="activity-desc">
-                    Recipient of the Student Undergrad Research Fellowship
-                    fellowship award for research on relevance of LLMs in
-                    undergraduate cse education. Worked with Dr. Dhruv Kumar and
-                    Ritvik Budhiraja from IIITD.
-                  </span>
-                </li>
-                <li>
-                  [Talk] Gave a Talk on 'Interactive Systems and API' at BITS
-                  Pilani, API Day
-                </li>
-                <li>
-                  Got Selected for the Represent Mentorship Program run by Dr.
-                  Tapan Parikh, Cornell Tech for budding HCI Researchers in
-                  India.
-                </li>
-                <li>
-                  Organised and conducted a Design Meet Up as the Coordinator of
-                  LeanIn@IIITD, for budding HCI researchers and designers at
-                  IIITD
-                </li>
-                <li>
-                  [Talk] Gave a Talk on 'Research in Industry' to share my
-                  experiences with budding researchers at IIITD.
-                </li>
-                <li>
-                  [Talk] Gave a Talk on 'STEM Opportunities for Women' to share
-                  my experiences with budding female engineers at IIITD.
-                </li>
-                <li>
-                  Got a chance to Mentor a group of 5 upcoming women researchers
-                  and engineers as a part of Women Who Code Program
-                </li>
-
-                <li>
-                  Awarded the Adobe Reseacrch Women in Tech Scholarship, 2022 !
-                  <span class="activity-desc">
-                    This was a monumental event for me! My research and interest
-                    in HCI helped me bag the Adobe WIT Scholarship, awarded to a
-                    total of 6 women students across India!
-                  </span>
-                </li>
-                <li>
-                  Got a selected for the MITACS Globalink Research Scholarship
-                  program, 2022.
-                </li>
-
-                <li>
-                  Top Scorer, 'Design of Interative Systems' Course, 2022
-                  <span class="activity-desc">
-                    While this might seem menial, this was the course that
-                    introduced me to Interactive Technologies and sparked my
-                    interest in HCI. This lead to me choosing HCI as the field I
-                    would want to work in! A crucial activity in my life:p
-                  </span>
-                </li>
+              <ul class="activity-list">
+                <li><strong>Started my PhD at the University of Michigan</strong> — August 2025.</li>
+                <li><strong>Weinberg Institute for Cognitive Science Graduate Fellowship</strong> — awarded in 2025 ($5,000).</li>
+                <li><strong>Adobe SPOT Award</strong> — 2024, for contributions to HCI research at Adobe.</li>
+                <li><strong>Reviewer, ACM CSCW</strong> — 2024.</li>
+                <li><strong>SURF Research Fellowship</strong> — 2023, for research on LLMs in undergraduate CS education.</li>
+                <li><strong>Adobe Research Women in Tech Scholarship</strong> — 2022, one of six recipients across India.</li>
+                <li><strong>MITACS Globalink Research Scholarship</strong> — 2022.</li>
+                <li><strong>Top Scorer, Design of Interactive Systems</strong> — 2022.</li>
+                <li><strong>Represent Mentorship Program</strong> — selected for Dr. Tapan Parikh's program at Cornell Tech.</li>
+                <li><strong>Design Meetup organiser</strong> — LeanIn@IIITD, for HCI researchers and designers.</li>
+                <li><strong>Research talks</strong> — Interactive Systems and API (BITS Pilani), Research in Industry, and STEM Opportunities for Women (IIIT Delhi).</li>
+                <li><strong>Women Who Code mentor</strong> — mentored five aspiring women researchers and engineers.</li>
               </ul>
             </div>
           </div>
@@ -786,8 +593,83 @@
 
     </div>
 
-    
+    <script>
+      (() => {
+        const container = document.querySelector('.scroll-container');
+        const slides = Array.from(container.querySelectorAll('.slide'))
+          .filter(slide => getComputedStyle(slide).display !== 'none');
+        let lastTransition = 0;
+        let wheelGestureActive = false;
+        let wheelIdleTimer;
 
+        function slideIndex() {
+          return Math.max(0, Math.min(slides.length - 1,
+            Math.round(container.scrollTop / container.clientHeight)));
+        }
 
+        function goToSlide(index, smooth = true) {
+          const slide = slides[Math.max(0, Math.min(slides.length - 1, index))];
+          const top = slide.getBoundingClientRect().top -
+            container.getBoundingClientRect().top + container.scrollTop;
+          container.scrollTo({ top, behavior: smooth ? 'smooth' : 'instant' });
+          history.replaceState(null, '', `#${slide.id}`);
+          lastTransition = Date.now();
+        }
+
+        function innerCanScroll(target, direction) {
+          for (let element = target; element && element !== container; element = element.parentElement) {
+            if (!(element instanceof HTMLElement)) continue;
+            const overflow = getComputedStyle(element).overflowY;
+            if (!['auto', 'scroll'].includes(overflow) || element.scrollHeight <= element.clientHeight + 2) continue;
+            if (direction > 0 && element.scrollTop + element.clientHeight < element.scrollHeight - 2) return true;
+            if (direction < 0 && element.scrollTop > 2) return true;
+          }
+          return false;
+        }
+
+        container.addEventListener('wheel', event => {
+          if (Math.abs(event.deltaY) < 2) return;
+          const direction = Math.sign(event.deltaY);
+          if (innerCanScroll(event.target, direction)) return;
+          event.preventDefault();
+
+          clearTimeout(wheelIdleTimer);
+          wheelIdleTimer = setTimeout(() => { wheelGestureActive = false; }, 260);
+          if (wheelGestureActive || Date.now() - lastTransition < 650) return;
+          wheelGestureActive = true;
+          const next = slideIndex() + direction;
+          if (next >= 0 && next < slides.length) goToSlide(next);
+        }, { passive: false });
+
+        document.querySelectorAll('.sidebar a[href^="#"]').forEach(link => {
+          link.addEventListener('click', event => {
+            const index = slides.findIndex(slide => `#${slide.id}` === link.getAttribute('href'));
+            if (index === -1) return;
+            event.preventDefault();
+            goToSlide(index);
+          });
+        });
+
+        document.addEventListener('keydown', event => {
+          if (event.altKey || event.ctrlKey || event.metaKey ||
+              event.target.closest('a, button, input, textarea, select, [contenteditable]')) return;
+          let direction = 0;
+          if (['PageDown', 'ArrowDown'].includes(event.key) || event.key === ' ') direction = 1;
+          if (['PageUp', 'ArrowUp'].includes(event.key)) direction = -1;
+          if (!direction || innerCanScroll(event.target, direction)) return;
+          event.preventDefault();
+          goToSlide(slideIndex() + direction);
+        });
+
+        const initialIndex = slides.findIndex(slide => `#${slide.id}` === location.hash);
+        if (initialIndex > 0) {
+          requestAnimationFrame(() => goToSlide(initialIndex, false));
+        }
+        window.addEventListener('hashchange', () => {
+          const index = slides.findIndex(slide => `#${slide.id}` === location.hash);
+          if (index >= 0) goToSlide(index);
+        });
+      })();
+    </script>
   </body>
 </html>
