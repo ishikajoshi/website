@@ -559,6 +559,13 @@ body{
 .experience-date { margin-top: 2px; color: #d9eefa; font: 600 11px/1.2 "Lato", sans-serif; }
 .experience-detail { margin-top: 2px; color: #eff8ff; font: 400 12px/1.25 "Lato", sans-serif; }
 
+.about-me-text .research-mentors {
+  margin: 12px 0 0;
+  color: #f5fbff;
+  font-size: 16px;
+  line-height: 1.45;
+}
+
 @media (max-width: 620px) {
   .experience-track { grid-template-columns: 1fr; gap: 9px; }
   .experience-track::before { top: 20px; bottom: 20px; left: 20px; right: auto; width: 2px; height: auto; }
