@@ -1602,3 +1602,62 @@ li {
   .page-3 .research-card h3 { font-size: 16px; }
   .page-6 .act-content { padding-inline: 15px; }
 }
+
+/* Subtle, discoverable scrollbars on the page and its scrollable sections. */
+.scroll-container,
+.page-2,
+.page-3,
+.publications-aside,
+.publication-scroll,
+.activity-window {
+  scrollbar-width: thin;
+  scrollbar-color: #286783 rgba(255, 255, 255, .24);
+}
+
+.scroll-container::-webkit-scrollbar,
+.page-2::-webkit-scrollbar,
+.page-3::-webkit-scrollbar,
+.publications-aside::-webkit-scrollbar,
+.publication-scroll::-webkit-scrollbar,
+.activity-window::-webkit-scrollbar {
+  display: block;
+  width: 7px;
+  height: 7px;
+}
+
+.scroll-container::-webkit-scrollbar-track,
+.page-2::-webkit-scrollbar-track,
+.page-3::-webkit-scrollbar-track,
+.publications-aside::-webkit-scrollbar-track,
+.publication-scroll::-webkit-scrollbar-track,
+.activity-window::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, .24);
+  border-radius: 999px;
+}
+
+.scroll-container::-webkit-scrollbar-thumb,
+.page-2::-webkit-scrollbar-thumb,
+.page-3::-webkit-scrollbar-thumb,
+.publications-aside::-webkit-scrollbar-thumb,
+.publication-scroll::-webkit-scrollbar-thumb,
+.activity-window::-webkit-scrollbar-thumb {
+  background: #286783;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  background-clip: padding-box;
+}
+
+/* A lighter thumb reads clearly against the dark blue introduction. */
+.page-2 {
+  scrollbar-color: #d9edf6 rgba(9, 49, 79, .32);
+}
+.page-2::-webkit-scrollbar-thumb { background-color: #d9edf6; }
+.page-2::-webkit-scrollbar-track { background: rgba(9, 49, 79, .32); }
+
+@media (max-width: 768px) {
+  /* The compact navigation also scrolls sideways on narrower phones. */
+  .navbar { scrollbar-width: thin; scrollbar-color: #c1dfeb rgba(255, 255, 255, .15); }
+  .navbar::-webkit-scrollbar { display: block; height: 4px; }
+  .navbar::-webkit-scrollbar-track { background: rgba(255, 255, 255, .15); }
+  .navbar::-webkit-scrollbar-thumb { background: #c1dfeb; border-radius: 999px; }
+}
