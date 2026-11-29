@@ -536,6 +536,25 @@ body{
   overflow: visible;
 }
 
+.experience-logo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.experience-logo--umich {
+  padding: 0;
+  background: #00274c;
+  border-color: #00274c;
+  border-radius: 5px;
+}
+
+.experience-logo--seal {
+  padding: 1px;
+  border-radius: 50%;
+}
+
 .experience-place { margin-top: 5px; color: #fff; font: 800 14px/1.2 "Lato", sans-serif; }
 .experience-date { margin-top: 2px; color: #d9eefa; font: 600 11px/1.2 "Lato", sans-serif; }
 .experience-detail { margin-top: 2px; color: #eff8ff; font: 400 12px/1.25 "Lato", sans-serif; }
